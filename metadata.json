@@ -1,0 +1,6 @@
+{
+  "name": "YatraAI - Smart Public Transport Platform India",
+  "description": "AI-Powered Enterprise Smart Mobility & Public Transport Management Platform for Indian Smart Cities and State Transport Corporations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
